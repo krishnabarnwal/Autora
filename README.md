@@ -24,8 +24,7 @@ Autora ships with no hard-coded persona: the architecture accepts any persona su
 
 <!-- Paste your deployed URLs here. -->
 
-- **Dashboard (frontend):** _add your Vercel URL_
-- **API health (backend):** _add your Render URL_`/api/health`
+- **Dashboard :** https://autora-chi.vercel.app/
 
 > The backend is hosted on a free tier that sleeps when idle, so the **first request after a period
 > of inactivity can take ~30–60s to cold-start**. Subsequent requests are fast. If the dashboard
