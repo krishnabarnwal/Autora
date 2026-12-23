@@ -240,7 +240,7 @@ The architecture boundary is unchanged and is the point of the whole phase:
 
 > **MongoDB decides (duplicates, repetition, published-topic authority, audit history, scheduler correctness). Breeth only remembers — it never decides, never blocks, and never costs an LLM call.**
 
-### 9.1 Roles
+### 9.1 Roles-
 
 | layer | authoritative for | how |
 |---|---|---|
