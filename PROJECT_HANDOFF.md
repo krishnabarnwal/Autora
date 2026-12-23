@@ -81,7 +81,7 @@ Note: `server/src/scheduler/.gitkeep` and `server/src/services/agent/.gitkeep` a
 - **Phase 7** — `services/llm`: provider factory + `gemini`/`mock` adapters, strict JSON parsing, retry with backoff, usage accounting. The provider name and endpoint never leak outside this directory.
 - **Phase 8** — candidate shaping for the editorial prompt.
 
-## 5. Phase 9 — editorial decision (1 LLM call)
+## 5. Phase 9 — editorial decision (1 LLM call)-
 
 `evaluateCandidates(candidates, {agent, provider})` asks the model, in one call, which candidate (if any) is worth publishing and why. `prompt.js` builds it, `schema.js` pins the response shape, `verify.js` rejects a malformed or hallucinated selection. The agent may legitimately answer "publish nothing" — that is a real editorial outcome, not a failure.
 
