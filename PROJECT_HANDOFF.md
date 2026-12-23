@@ -247,7 +247,7 @@ The architecture boundary is unchanged and is the point of the whole phase:
 | MongoDB `TopicMemory` | duplicate prevention, repetition gates (`BLOCKED`/`DISCOURAGED`/`ALLOWED`), published-topic authority, audit history | unique index `(agentId, normalizedTopic)` + `checkRepetition`/`recordDecision` |
 | Breeth | **nothing** — optional strategic context only | one `POST /v1/episodes` per cycle recording the decision; `POST /v1/search` implemented but **not consulted by any decision** |
 
-### 9.2 Files added and modified
+### 9.2 Files added and modified-
 
 **Created (source):** `server/src/services/breeth/index.js` (334 lines) — the isolated client: config gating, secret stripping, bounded HTTP (explicit `AbortController` + `setTimeout` timeout, never `AbortSignal.timeout`), episode shaping, `searchMemory`, and failure mapping. This is the **only place in the codebase** that builds an `Authorization` header or speaks to `api.thebreeth.com`.
 
