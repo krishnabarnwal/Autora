@@ -85,7 +85,7 @@ Note: `server/src/scheduler/.gitkeep` and `server/src/services/agent/.gitkeep` a
 
 `evaluateCandidates(candidates, {agent, provider})` asks the model, in one call, which candidate (if any) is worth publishing and why. `prompt.js` builds it, `schema.js` pins the response shape, `verify.js` rejects a malformed or hallucinated selection. The agent may legitimately answer "publish nothing" — that is a real editorial outcome, not a failure.
 
-## 6. Phase 10 / 10B — generation and publishing
+## 6. Phase 10 / 10B — generation and publishing-
 
 `generatePost(...)` produces a `FinalPost` in the persona's voice (1 LLM call), `verifyGeneratedPost` enforces length, voice, and source-citation rules. `publishFinalPost(...)` writes the `Post` and a `published` `TopicMemory` row in one step, and is the only writer of published content.
 
