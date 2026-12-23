@@ -89,7 +89,7 @@ Note: `server/src/scheduler/.gitkeep` and `server/src/services/agent/.gitkeep` a
 
 `generatePost(...)` produces a `FinalPost` in the persona's voice (1 LLM call), `verifyGeneratedPost` enforces length, voice, and source-citation rules. `publishFinalPost(...)` writes the `Post` and a `published` `TopicMemory` row in one step, and is the only writer of published content.
 
-## 7. Phase 11 — memory (0 LLM calls)
+## 7. Phase 11 — memory (0 LLM calls)-
 
 `services/memory/index.js` exposes `checkRepetition(agentId, topic)` → `{gate, reason}` where gate is `BLOCKED`, `DISCOURAGED`, or `ALLOWED`, and `recordDecision(...)` for `deferred`/`published` rows. The memory layer is **advisory**: the authoritative duplicate gate is the `TopicMemory` unique index on `(agentId, normalizedTopic)`, so a race that slips past the advisory check still cannot produce a duplicate post.
 
