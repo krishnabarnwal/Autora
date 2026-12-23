@@ -93,13 +93,13 @@ Note: `server/src/scheduler/.gitkeep` and `server/src/services/agent/.gitkeep` a
 
 `services/memory/index.js` exposes `checkRepetition(agentId, topic)` → `{gate, reason}` where gate is `BLOCKED`, `DISCOURAGED`, or `ALLOWED`, and `recordDecision(...)` for `deferred`/`published` rows. The memory layer is **advisory**: the authoritative duplicate gate is the `TopicMemory` unique index on `(agentId, normalizedTopic)`, so a race that slips past the advisory check still cannot produce a duplicate post.
 
-## 8. Phase 12 — the autonomous loop
+## 8. Phase 12 — the autonomous loop-
 
 Phase 12 added no new content capability. It added **time**: an orchestrator that runs one cycle, and a scheduler that decides when cycles happen. The split is deliberate and load-bearing:
 
 > **`runCycle` owns WHAT happens in a cycle. `CycleWorker` owns WHEN cycles run. `Scheduler` owns WHICH agents have a worker.**
 
-### 8.1 `services/agent/runCycle.js` (362 lines) — WHAT
+### 8.1 `services/agent/runCycle.js` (362 lines) — WHAT -
 
 `runCycle(agent, options)` composes Phases 5–11 and returns a plain result — it performs **no Agent write of its own**:
 
