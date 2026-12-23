@@ -6,7 +6,7 @@ _Handoff rewritten 2026-08-09 after Phase 12, then extended the same day with §
 
 An autonomous AI persona (reference persona: **Sentinel**, an AI security researcher) that discovers technology topics from live sources, decides on its own whether each is worth publishing, writes it in a consistent voice, remembers what it published, and avoids repetition — with no human prompting after `POST /api/agent/init`. "Publishing" is simulated by persisting to the app's own MongoDB and exposing it via `GET /api/agent/feed`; there is no real social posting.
 
-**As of Phase 12 the pipeline is wired into a running autonomous loop.** A registered agent cycles on a timer with no further input:
+**As of Phase 12 the pipeline is wired into a running autonomous loop.** A registered agent cycles on a timer with no further input:-
 
 ```
 scheduler (one CycleWorker per agent, owns WHEN)
