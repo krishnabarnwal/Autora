@@ -268,7 +268,7 @@ Two capabilities, exactly two endpoints from the officially documented contract 
 
 **Search is implemented but intentionally NOT used in the autonomous decision path.** No function anywhere in the pipeline calls `searchMemory()`. It exists as retrieval for a human or for a future phase; today the agent never consults Breeth when deciding. Nothing in this phase claims otherwise.
 
-### 9.4 Failure isolation
+### 9.4 Failure isolation-
 
 Every Breeth failure mode — disabled, unkeyed, timeout, 401, 403, 429, 500, malformed JSON, network error — resolves to the value `{ok:false, available:false, errorCode}` instead of throwing. Because a failed Breeth write leaves `result.failed` `false` and `result.errors` `[]`, it can **never** reach the worker's `consecutiveFailures` counter and **never** triggers scheduler exponential backoff (§8.3). Publishing completes, MongoDB memory recording completes, and the post lands on the feed. A second try/catch inside `recordStrategicMemory` contains even a client that throws (pinned by test).
 
