@@ -259,7 +259,7 @@ The architecture boundary is unchanged and is the point of the whole phase:
 - `server/src/services/agent/runCycle.js` (now 442 lines) — `breeth: breethService` added to `DEFAULT_SERVICES` (DI, so the default config makes it a no-op), a `recordStrategicMemory` helper, and one call site right after `recordDeferredCandidate(...)`. `result` gains a `breeth` field that is **never** folded into `failed`, **never** added to `errors`, and **never** written to Agent state by the worker.
 - `.env.example` — exactly three new keys (§9.6), with `BREETH_API_KEY=` left empty.
 
-### 9.3 Breeth capabilities actually used
+### 9.3 Breeth capabilities actually used -
 
 Two capabilities, exactly two endpoints from the officially documented contract (`docs.thebreeth.com`), verified before any HTTP code was written:
 
