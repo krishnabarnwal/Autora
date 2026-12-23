@@ -37,7 +37,7 @@ Build discipline: **one phase at a time — implement, test, verify, report, the
 - **Tests:** built-in `node:test` runner (no Jest/Mocha). `npm test` = `node --test --test-concurrency=1 --test-timeout=60000 "test/**/*.test.js"`. There is **no lint or typecheck script** in `server/package.json` (scripts are only `start`, `dev`, `test`).
 - **Client:** React + Vite + Tailwind. Currently only a Phase 1 health-check shell (`client/src/App.jsx`); the real dashboard is Phase 14.
 
-## 3. Current folder structure (source, excluding node_modules)
+## 3. Current folder structure (source, excluding node_modules)-
 
 ```
 server/src/
