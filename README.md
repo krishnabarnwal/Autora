@@ -477,4 +477,4 @@ client/
 
 ## License
 
-[MIT](LICENSE) © Krishna Kumar Barnwal
+[MIT](LICENSE) © Krishna Kumar Barnwal.
