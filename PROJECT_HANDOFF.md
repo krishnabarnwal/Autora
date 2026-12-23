@@ -70,7 +70,7 @@ client/src/              App.jsx (Phase 1 shell), services/api.js, main.jsx (das
 
 Note: `server/src/scheduler/.gitkeep` and `server/src/services/agent/.gitkeep` are **still present** even though both directories now hold real code. Phase 11 deleted `services/memory/.gitkeep` when it filled that directory; these two were left in place. Harmless, but inconsistent.
 
-## 4. Phases 1–8: foundation (all complete, all tested)
+## 4. Phases 1–8: foundation (all complete, all tested)-
 
 - **Phase 1** — monorepo scaffold, `GET /api/health`, client health shell.
 - **Phase 2** — `config/env.js`: typed config, `validateConfig()` (throws on a bad production combination, returns `{warnings}`), `publicConfig()` (never emits a secret). `config/database.js`: connect/disconnect, ephemeral opt-in.
