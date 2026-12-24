@@ -14,7 +14,7 @@ variable name only.
 ---
 
 ## 1. Ground rules given up front (repeated in nearly every prompt) - 
-   
+    
 These were restated on almost every task, because they are the constraints that kept the build
 coherent across 12+ phases:
 
