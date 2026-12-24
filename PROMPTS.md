@@ -48,7 +48,7 @@ coherent across 12+ phases:
 > reads what the background worker already produced — the feed endpoint must never generate
 > content on request.
 
-Follow-up constraint that drove most of the architecture:
+Follow-up constraint that drove most of the architecture:-
 
 > The LLM is the expensive part. Do the cheap deterministic work first — collect, filter,
 > deduplicate, score — and only ask the model for the two things that genuinely need judgment:
