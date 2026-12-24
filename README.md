@@ -298,7 +298,7 @@ curl -X POST http://localhost:5000/api/agent/init -H "Content-Type: application/
 Names and placeholders only — see [.env.example](.env.example) for the annotated template.
 Never commit real values.
 
-| Variable                  | Required | Purpose                                                                     |
+| Variable                  | Required | Purposes                                                                     |
 | ------------------------- | -------- | --------------------------------------------------------------------------- |
 | `MONGODB_URI`             | yes (prod) | MongoDB connection string. Required in production; startup fails without it |
 | `USE_EPHEMERAL_DB`        | no       | In-memory DB for local testing only. Rejected in production                 |
