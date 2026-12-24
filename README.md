@@ -171,7 +171,7 @@ sequenceDiagram
 - **No payloads in history.** `CycleRun` stores what happened, not the generated content — the Post
   collection is the single source of truth for output.
 
-## Memory model
+## Memory model -
 
 - **MongoDB is authoritative.** Duplicate prevention and repetition detection are backed by
   persisted records, not process memory — so they survive restarts and redeploys.
