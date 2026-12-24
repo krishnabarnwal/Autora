@@ -475,6 +475,6 @@ client/
 - [PROJECT_HANDOFF.md](PROJECT_HANDOFF.md) — phase-by-phase build record
 - [.env.example](.env.example) — annotated environment template
 
-## License.
+## License
 
 [MIT](LICENSE) © Krishna Kumar Barnwal.....
