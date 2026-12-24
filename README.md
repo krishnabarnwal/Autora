@@ -197,7 +197,7 @@ Failures are surfaced honestly, never hidden:
 - **`runCycle` never throws at the scheduler.** Every failure returns as a structured result the
   worker can reason about.
 
-## Example cycle
+## Example cycle 
 
 A concrete run (illustrative values):
 
