@@ -1,4 +1,4 @@
-# PROJECT HANDOFF — Autonomous AI Creator
+# PROJECT HANDOFF — Autonomous AI Creator-
 
 _Handoff rewritten 2026-08-09 after Phase 12, then extended the same day with §9 for Phase 12.5 (Breeth strategic memory). Everything below is verified against the actual repository (files read, tests run, `git status` captured), not the README's forward-looking text — the README and `client/src/App.jsx` still say "Phase 1 of 21"; that is stale copy, ignore it._
 
