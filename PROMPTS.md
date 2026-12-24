@@ -57,7 +57,7 @@ Follow-up constraint that drove most of the architecture:
 
 ---
 
-## 3. Phase prompts (the build sequence)
+## 3. Phase prompts (the build sequence) -
 
 Each was issued as its own brief, with the phase-discipline rule attached.
 
