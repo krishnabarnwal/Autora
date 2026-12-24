@@ -227,7 +227,7 @@ topic is remembered so it's never republished.
 - **System health** — the five subsystems (API, MongoDB, LLM provider, scheduler, strategic memory),
   each with an honest verdict (including "unknown" when the dashboard hasn't heard from one).
 
-## Tech stack
+## Tech stack 
 
 | Layer      | Choice                                                                 |
 | ---------- | ---------------------------------------------------------------------- |
