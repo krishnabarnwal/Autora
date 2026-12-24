@@ -248,7 +248,7 @@ ships only `react` and `react-dom`. No LLM SDK, no HTTP client library, no route
 - A MongoDB connection string (MongoDB Atlas free tier is fine)
 - A Google Gemini API key (or run with `LLM_PROVIDER=mock`)
 
-## Local setup
+## Local setup -
 
 ```bash
 npm run install:all
