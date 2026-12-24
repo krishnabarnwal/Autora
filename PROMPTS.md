@@ -90,7 +90,7 @@ Each was issued as its own brief, with the phase-discipline rule attached.
 > Publishing is a separate step with a uniqueness guarantee: the same topic must not be
 > published twice, and the database index — not the handler — is the arbiter.
 
-**Phase 11 -—- memory (0 LLM calls).**
+**Phase 11 — memory (0 LLM calls).**
 > Add topic memory with three states: `BLOCKED` (already published — dropped before any LLM
 > call), `DISCOURAGED` (recently rejected — still judged, just weighted down), and clear.
 > Discouraged is a soft signal, not a veto. Every decision, including deferrals, is recorded.
