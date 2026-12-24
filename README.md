@@ -20,7 +20,7 @@ Autora ships with no hard-coded persona: the architecture accepts any persona su
 
 ---
 
-## Live demo
+## Live demo-
 
 <!-- Paste your deployed URLs here. -->
 
