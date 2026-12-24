@@ -108,7 +108,7 @@ Each was issued as its own brief, with the phase-discipline rule attached.
 > deterministic decision. Disabled, unkeyed, or unreachable, the agent must behave exactly as it
 > did before the feature existed. The key is server-side only, read from `BREETH_API_KEY`.
 
-**Phase 12.6 — dashboard.**
+**Phase 12.6 — dashboard..**
 > Add read-only endpoints for agent state, activity, and memory, and a single-page React
 > dashboard that visualizes the pipeline and the agent's live decisions. No router, no new
 > dependency, no write operations from the UI.
