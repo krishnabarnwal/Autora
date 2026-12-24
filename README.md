@@ -83,7 +83,7 @@ LIVE SOURCES -> COLLECTOR -> LOCAL FILTER -> DEDUPE -> SCORING -> CANDIDATES
     -> VALIDATION -> MONGODB -> FEED API -> DASHBOARD
 ```
 
-### Who decides *when*: the scheduler
+### Who decides *when*: the scheduler 
 
 Autonomy is a scheduling problem as much as a content problem. Three layers split the concern:
 
