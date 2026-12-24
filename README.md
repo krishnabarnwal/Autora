@@ -32,7 +32,7 @@ Autora ships with no hard-coded persona: the architecture accepts any persona su
 
 ---
 
-## Why this isn't just a chatbot
+## Why this isn't just a chatbot -
 
 A normal LLM application is reactive: a human has to ask before anything happens.
 
