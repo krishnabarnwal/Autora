@@ -39,7 +39,7 @@ coherent across 12+ phases:
 ---
 
 ## 2. Framing prompt — what the system had to be -
-
+ 
 > Build an **Autonomous AI Creator** for Problem Statement 3: an AI persona that operates on its
 > own schedule with no human prompting after initialization. It must discover real topics from
 > live sources, decide for itself whether anything is worth publishing, write the piece in a
