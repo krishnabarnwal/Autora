@@ -216,7 +216,7 @@ The next cycle, a genuinely new prompt-injection disclosure arrives, clears the 
 generation runs (call #2), the post is schema-validated, persisted behind the unique index, and the
 topic is remembered so it's never republished.
 
-## Screenshots 
+## Screenshots -
 
 <!-- Screenshot files are added under assets/ in a later pass; this section describes them so the
      README reads fully on its own until the images land. -->
