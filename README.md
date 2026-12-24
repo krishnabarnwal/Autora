@@ -242,7 +242,7 @@ topic is remembered so it's never republished.
 Server production dependencies are only `cors`, `dotenv`, `express`, and `mongoose`. The client
 ships only `react` and `react-dom`. No LLM SDK, no HTTP client library, no router.
 
-## Requirements
+## Requirements 
 
 - Node.js 20+
 - A MongoDB connection string (MongoDB Atlas free tier is fine)
