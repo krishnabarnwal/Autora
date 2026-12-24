@@ -28,7 +28,7 @@ Design priorities (persistent, from the project owner): reliability over complex
 
 Build discipline: **one phase at a time — implement, test, verify, report, then STOP and wait for go-ahead.**
 
-## 2. Tech stack-
+## 2. Tech stack
 
 - **Monorepo** with a root `package.json` orchestrating `server/` and `client/` (`npm run install:all`, `dev:server`, `dev:client`, `test`).
 - **Server:** Node.js ESM (`"type":"module"`, engines `>=20`), Express `5.1.0`, Mongoose `9.9.1`, `cors`, `dotenv`. Dev-only: `mongodb-memory-server` `11.2.0`.
