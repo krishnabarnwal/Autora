@@ -2,7 +2,7 @@
 
 _Handoff rewritten 2026-08-09 after Phase 12, then extended the same day with §9 for Phase 12.5 (Breeth strategic memory). Everything below is verified against the actual repository (files read, tests run, `git status` captured), not the README's forward-looking text — the README and `client/src/App.jsx` still say "Phase 1 of 21"; that is stale copy, ignore it._
 
-## 1. Project purpose & current architecture
+## 1. Project purpose & current architecture-
 
 An autonomous AI persona (reference persona: **Sentinel**, an AI security researcher) that discovers technology topics from live sources, decides on its own whether each is worth publishing, writes it in a consistent voice, remembers what it published, and avoids repetition — with no human prompting after `POST /api/agent/init`. "Publishing" is simulated by persisting to the app's own MongoDB and exposing it via `GET /api/agent/feed`; there is no real social posting.
 
