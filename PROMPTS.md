@@ -115,7 +115,7 @@ Each was issued as its own brief, with the phase-discipline rule attached.
 
 ---
 
-## 4. Debugging prompts that changed the code
+## 4. Debugging prompts that changed the code-
 
 These were investigation prompts, and each produced a real fix.
 
