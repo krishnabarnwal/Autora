@@ -151,7 +151,7 @@ sequenceDiagram
     R-->>W: structured result (never throws)
 ```
 
-## Key engineering decisions 
+## Key engineering decisions -
 
 - **Deterministic work before any model call.** Fetching, filtering, dedupe, scoring, and the
   memory gate are plain code. The LLM is reached only after the cheap work has narrowed the field —
