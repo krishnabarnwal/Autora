@@ -182,7 +182,7 @@ sequenceDiagram
   did before the feature existed: it can never fail a cycle, trigger backoff, block publishing, or
   override a deterministic decision. It is **disabled by default**.
 
-## Failure handling
+## Failure handling -
 
 Failures are surfaced honestly, never hidden:
 
