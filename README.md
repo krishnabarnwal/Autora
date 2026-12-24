@@ -293,7 +293,7 @@ curl -X POST http://localhost:5000/api/agent/init -H "Content-Type: application/
 > testing only**. It is explicitly rejected in production — it is never a silent fallback for a
 > missing `MONGODB_URI`.
 
-## Environment variables
+## Environment variables -
 
 Names and placeholders only — see [.env.example](.env.example) for the annotated template.
 Never commit real values.
