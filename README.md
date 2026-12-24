@@ -49,7 +49,7 @@ the generation: deciding **when** to run, **what** is worth covering, **whether*
 all, and **not repeating** past work — reliably, unattended, and without burning API quota on
 every cycle. That machinery is the project.
 
-## The autonomous loop
+## The autonomous loop 
 
 You call `POST /api/agent/init` once with a persona. Nothing else is ever called. From that moment
 a background worker runs the agent on its own schedule, and each cycle it:
