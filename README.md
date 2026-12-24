@@ -95,7 +95,7 @@ Autonomy is a scheduling problem as much as a content problem. Three layers spli
 - **`runCycle`** — owns **what** happens in a cycle (the 7 steps above). It never throws at the
   scheduler; every result comes back structured.
 
-## Architecture
+## Architecture -
 
 ```mermaid
 flowchart LR
